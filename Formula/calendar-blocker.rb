@@ -4,7 +4,7 @@ class CalendarBlocker < Formula
   # The url and sha256 lines below are rewritten by the update-tap workflow in
   # jslow421/cal-block on each release. Keep them at two-space indent, one per line.
   url "https://github.com/jslow421/cal-block/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "ce4903e292c79f49dcfe6370c5e11cc800b20be82fcd2f2b8f2956637ad72bae"
   license :cannot_represent
   head "https://github.com/jslow421/cal-block.git", branch: "main"
 
